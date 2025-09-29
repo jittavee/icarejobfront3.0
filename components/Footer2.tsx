@@ -25,10 +25,10 @@ const Footer = () => {
 
           {/* For Company */}
           <div>
-            <h3 className="font-bold text-lg mb-4 text-gray-900">สำหรับประกาศงานฟรี</h3>
+            <h3 className="font-bold text-lg mb-4 text-gray-900">การติดต่อ</h3>
             <ul className="space-y-2 text-sm">
-              <li><Link href="#" className="text-gray-600 hover:text-green-500">ลงประกาศงาน</Link></li>
-              <li><Link href="#" className="text-gray-600 hover:text-green-500">อัตราค่าบริการ</Link></li>
+              <li><Link href="https://gmail.com" className="text-gray-600 hover:text-green-500">Email ktcm02@ktcm.ac.th</Link></li>
+              <li><Link href="https://line.me/R/ti/p/~icarejob.online" className="text-gray-600 hover:text-green-500">LineId icarejob.online</Link></li>
             </ul>
           </div>
 
